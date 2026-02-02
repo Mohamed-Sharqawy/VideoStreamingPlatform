@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming\\VideoStreaming.csproj": {}
+    "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming.Domain\\VideoStreaming.Domain.csproj": {}
   },
   "projects": {
-    "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming\\VideoStreaming.csproj": {
+    "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming.Domain\\VideoStreaming.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming\\VideoStreaming.csproj",
-        "projectName": "VideoStreaming",
-        "projectPath": "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming\\VideoStreaming.csproj",
+        "projectUniqueName": "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming.Domain\\VideoStreaming.Domain.csproj",
+        "projectName": "VideoStreaming.Domain",
+        "projectPath": "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming.Domain\\VideoStreaming.Domain.csproj",
         "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-        "outputPath": "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming\\obj\\",
+        "outputPath": "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

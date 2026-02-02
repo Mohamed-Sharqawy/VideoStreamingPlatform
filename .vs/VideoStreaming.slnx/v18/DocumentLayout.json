@@ -1,20 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Streaming Platform Project\\VideoStreaming\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{C850E89B-4BCC-44A2-B9D3-E7529F05A947}|VideoStreaming.Infrastructure\\VideoStreaming.Infrastructure.csproj|d:\\streaming platform project\\videostreaming\\videostreaming.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C850E89B-4BCC-44A2-B9D3-E7529F05A947}|VideoStreaming.Infrastructure\\VideoStreaming.Infrastructure.csproj|solutionrelative:videostreaming.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7EE059EA-3112-4414-931D-A541B21142AA}|VideoStreaming.Application\\VideoStreaming.Application.csproj|d:\\streaming platform project\\videostreaming\\videostreaming.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7EE059EA-3112-4414-931D-A541B21142AA}|VideoStreaming.Application\\VideoStreaming.Application.csproj|solutionrelative:videostreaming.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{13F8FEFA-F28A-4E00-B69E-ECEDFD6A30FA}|VideoStreaming\\VideoStreaming.csproj|d:\\streaming platform project\\videostreaming\\videostreaming\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{13F8FEFA-F28A-4E00-B69E-ECEDFD6A30FA}|VideoStreaming\\VideoStreaming.csproj|solutionrelative:videostreaming\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -22,7 +9,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -35,45 +22,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming.Infrastructure\\Class1.cs",
-              "RelativeDocumentMoniker": "VideoStreaming.Infrastructure\\Class1.cs",
-              "ToolTip": "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming.Infrastructure\\Class1.cs",
-              "RelativeToolTip": "VideoStreaming.Infrastructure\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T14:44:01.051Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming.Application\\Class1.cs",
-              "RelativeDocumentMoniker": "VideoStreaming.Application\\Class1.cs",
-              "ToolTip": "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming.Application\\Class1.cs",
-              "RelativeToolTip": "VideoStreaming.Application\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T14:43:31.833Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming\\Class1.cs",
-              "RelativeDocumentMoniker": "VideoStreaming\\Class1.cs",
-              "ToolTip": "D:\\Streaming Platform Project\\VideoStreaming\\VideoStreaming\\Class1.cs",
-              "RelativeToolTip": "VideoStreaming\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T14:42:47.959Z",
-              "EditorCaption": ""
             }
           ]
         }

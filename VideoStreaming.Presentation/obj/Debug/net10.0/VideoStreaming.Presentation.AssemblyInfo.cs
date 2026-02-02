@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VideoStreaming.Presentation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c564ca58f272b8f5349d8cf254f23b39e4d3b2fc")]
 [assembly: System.Reflection.AssemblyProductAttribute("VideoStreaming.Presentation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VideoStreaming.Presentation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

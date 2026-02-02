@@ -6,4 +6,12 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="Dtos\ResponseDto\" />
+    <Folder Include="Dtos\RequestDto\" />
+    <Folder Include="IServices\" />
+    <Folder Include="IRepo\" />
+    <Folder Include="Services\" />
+  </ItemGroup>
+
 </Project>
