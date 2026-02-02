@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="VideoStreaming.Application/VideoStreaming.Application.csproj" Id="7ee059ea-3112-4414-931d-a541b21142aa" />
+  <Project Path="VideoStreaming.Infrastructure/VideoStreaming.Infrastructure.csproj" Id="c850e89b-4bcc-44a2-b9d3-e7529f05a947" />
+  <Project Path="VideoStreaming.Presentation/VideoStreaming.Presentation.csproj" Id="d2f14345-6945-43d3-8e45-d565f01d17f6" />
+  <Project Path="VideoStreaming/VideoStreaming.Domain.csproj" Id="13f8fefa-f28a-4e00-b69e-ecedfd6a30fa" />
+</Solution>
